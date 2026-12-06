@@ -3,8 +3,6 @@ name: CI 审批提醒
 # 扫描等待维护者批准的 fork PR CI 运行（action_required），
 # 有积压时自动创建/更新提醒 issue，处理完自动关闭。
 on:
-  schedule:
-    - cron: '0 1 * * *' # UTC 01:00 = 北京时间 09:00
   workflow_dispatch:
 
 permissions:
